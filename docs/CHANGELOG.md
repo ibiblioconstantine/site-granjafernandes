@@ -175,3 +175,11 @@ A documentação integral das decisões permanece no repositório privado de con
 
 ### Rastreabilidade
 - `GF-CODE-046` — conclusão complementar das Tasks 65/66 na Home.
+
+
+## 2026-10-25 — Preços do catálogo direcionados para consulta
+
+- Removidos os valores unitários publicados nas opções de 06, 10, 12 e 20 ovos nas páginas `index.html` e `nossos-ovos.html`.
+- Em cada opção, o preço foi substituído por **“Consulte o preço pelo WhatsApp”**, preservando as embalagens e os CTAs de contato para conduzir o cliente ao atendimento comercial.
+- Mantidos os valores que não são preços dos produtos, como a taxa de entrega e as condições de entrega já informadas.
+- Commit de código: `GF-CODE-047`.
