@@ -111,3 +111,5 @@ A matriz integral e atualizada permanece no repositório privado de controle do 
 - **65** — Página Início: removido **CONHEÇA A GRANJA**; **FAÇA SEU PEDIDO** passou a direcionar para `nossos-ovos.html`; `hero-granja.png` passou a ocupar toda a largura no topo do hero; o cartão/caixa **Direto da granja** foi eliminado integralmente; ícones de WhatsApp adicionados aos CTAs com ação WhatsApp; mensagem de compras em maior quantidade e botão **CONSULTAR ATACADO** centralizados. Status: **Confirmado**.
 
 - **66** — Clube e CTAs: removido CTA principal sob o slogan da Home; bloco HTML vazio remanescente também eliminado; ajustada tipografia dos CTAs WhatsApp para uma linha; removida seta do botão do Clube; texto do Clube atualizado; criada `clube.html` com conteúdo provisório; botões relacionados ao Clube direcionados à nova página. Status: **Confirmado**.
+
+- **67** — Catálogo / Estratégia comercial: removidos os preços dos pacotes de 06, 10, 12 e 20 ovos nas páginas Início e Nossos Ovos; cada opção agora exibe “Consulte o preço pelo WhatsApp” e mantém o CTA de contato. Valores de entrega não foram alterados. Status: **Confirmado**.
