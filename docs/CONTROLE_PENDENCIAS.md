@@ -13,7 +13,7 @@ Documento de acompanhamento da primeira versão do site publicada via GitHub Pag
 | 5 | Entrega | Horário/turno de atendimento e retirada | Alta | Confirmado |
 | 6 | Entrega | Taxa de entrega | Crítica | Confirmado |
 | 7 | Entrega | Pedido mínimo | Alta | Confirmado |
-| 8 | Pagamento | Formas de pagamento | Alta | Pendente |
+| 8 | Pagamento | Formas de pagamento | Alta | Confirmado |
 | 9 | Clube | Preço dos planos | Crítica | Em revisão |
 | 10 | Clube | Quantidade por entrega | Crítica | Em revisão |
 | 11 | Clube | Dia da entrega | Alta | Em revisão |
@@ -32,7 +32,7 @@ Documento de acompanhamento da primeira versão do site publicada via GitHub Pag
 | 24 | Produtos | Caixa atacado 30 dúzias | Alta | Confirmado |
 | 25 | Produtos | Preço/condição da caixa atacado | Média | Confirmado |
 | 26 | Conteúdo | Texto institucional definitivo | Alta | Pendente |
-| 27 | Conteúdo | Receitas iniciais | Média | Pendente |
+| 27 | Conteúdo | Receitas iniciais | Média | Confirmado |
 | 28 | Conteúdo | Dicas/educação | Média | Pendente |
 | 29 | Mídias | Fotos institucionais reais | Alta | Confirmado |
 | 30 | Mídias | Imagem oficial do Header | Alta | Pendente |
@@ -113,3 +113,5 @@ A matriz integral e atualizada permanece no repositório privado de controle do 
 - **66** — Clube e CTAs: removido CTA principal sob o slogan da Home; bloco HTML vazio remanescente também eliminado; ajustada tipografia dos CTAs WhatsApp para uma linha; removida seta do botão do Clube; texto do Clube atualizado; criada `clube.html` com conteúdo provisório; botões relacionados ao Clube direcionados à nova página. Status: **Confirmado**.
 
 - **67** — Catálogo / Estratégia comercial: removidos os preços dos pacotes de 06, 10, 12 e 20 ovos nas páginas Início e Nossos Ovos; cada opção agora exibe “Consulte o preço pelo WhatsApp” e mantém o CTA de contato. Valores de entrega não foram alterados. Status: **Confirmado**.
+
+- **68** — Atendimento / WhatsApp: atualizado o número principal de atendimento e vendas para **(41) 99266-9630** em todas as páginas públicas e no script central de geração dos links WhatsApp. Status: **Confirmado**.
