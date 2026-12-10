@@ -1,4 +1,4 @@
-const WHATSAPP = '5541992076345';
+const WHATSAPP = '5541992669630';
 
 function whatsappUrl(message = 'Olá! Gostaria de fazer um pedido de ovos caipiras da Granja Fernandes.') {
   return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`;
