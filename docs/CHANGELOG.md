@@ -183,3 +183,11 @@ A documentação integral das decisões permanece no repositório privado de con
 - Em cada opção, o preço foi substituído por **“Consulte o preço pelo WhatsApp”**, preservando as embalagens e os CTAs de contato para conduzir o cliente ao atendimento comercial.
 - Mantidos os valores que não são preços dos produtos, como a taxa de entrega e as condições de entrega já informadas.
 - Commit de código: `GF-CODE-047`.
+
+
+## 2026-12-10 — Atualização do WhatsApp principal
+
+- Atualizado o número principal de atendimento e vendas para **(41) 99266-9630** em todas as páginas públicas que exibem contato.
+- Atualizado o número de destino centralizado em `assets/js/main.js`, garantindo que os CTAs `data-whatsapp` abram a conversa com o número principal.
+- Mantidos os textos de mensagem dos botões e os demais elementos visuais.
+- Commit de código: `GF-CODE-048`.
