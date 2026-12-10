@@ -6,13 +6,15 @@ Versão estática da primeira implementação pública da Granja Fernandes — O
 - Branch: `main`
 - Fonte do GitHub Pages: `/` (raiz)
 - Arquivo de entrada: `index.html`
-- Custom domain: `www.granjafernandes.com.br`
+- GitHub Pages: `https://ibiblioconstantine.github.io/site-granjafernandes/`
+- Domínio personalizado: configuração DNS/CNAME ainda pendente
 - O arquivo `.nojekyll` desativa a interpretação Jekyll para esta versão estática.
 
 ## Estrutura
 - `index.html` — Home
 - `nossa-historia.html` — Nossa História
-- `nossos-ovos.html` — Nossos Ovos e Clube
+- `nossos-ovos.html` — Nossos Ovos
+- `clube.html` — Clube de Ovos
 - `receitas.html` — Receitas e Dicas
 - `contato.html` — Contato, entrega e localização
 - `404.html` — página de erro
@@ -21,11 +23,10 @@ Versão estática da primeira implementação pública da Granja Fernandes — O
 - `assets/images/` — logo e imagem principal
 - `assets/images/products/` — produtos
 - `assets/images/recipes/` — imagens das receitas, associadas por nome à página Receitas
-- `CNAME` — domínio personalizado
 - `.nojekyll` — publicação estática sem Jekyll
 
 ## Dados operacionais utilizados
-- WhatsApp: (41) 99207-6345
+- WhatsApp: (41) 99266-9630
 - E-mail: contato@granjafernandes.com.br
 - Atendimento presencial: segunda a sexta 09:00–17:00; sábado 09:00–12:00; domingo fechado.
 - Pedidos via WhatsApp: todos os dias, em qualquer horário.
@@ -34,7 +35,7 @@ Versão estática da primeira implementação pública da Granja Fernandes — O
 - Taxa: R$ 10,00.
 - Mínimo: 05 dúzias.
 - Endereço: Granja Fernandes, Areia Branca dos Assis Guapiara, Mandirituba - PR, 83800-000.
-- Produtos: 06 ovos R$ 9,00; 10 ovos R$ 15,00; 12 ovos R$ 18,00; 20 ovos R$ 30,00; caixa de 30 dúzias sob consulta.
+- Produtos: 06, 10, 12 e 20 ovos: preço sob consulta pelo WhatsApp; caixa de 30 dúzias sob consulta.
 
 ## Pendências que continuam fora desta V1
 Não foram inventados dados para pontos ainda não confirmados no material do projeto, incluindo certificações sanitárias, textos jurídicos, história detalhada da família e regras/preços do Clube.
