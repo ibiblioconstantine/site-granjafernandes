@@ -221,3 +221,20 @@ O site está acessível pelo domínio personalizado com HTTPS: `https://www.gran
 - Aplicados metadados temporários `noindex, nofollow`.
 - Criado `docs/MANUTENCAO_SITE.md` com escopo, comportamento, limitações e procedimento de reversão.
 - Identificadores: `GF-CODE-070` e `GF-DOC-070`.
+
+
+## 2026-12-31 — Página interna de classificação de ovos
+
+- Criada a página independente `classificacao-ovos.html`, destinada ao uso interno da Granja Fernandes.
+- A página não foi adicionada ao menu, cabeçalho, rodapé ou demais links de navegação do site.
+- Incluídos metadados `noindex, nofollow, noarchive` para orientar mecanismos de busca a não indexarem a página.
+- Conferidos os limites de peso no Anexo I da Portaria SDA/MAPA nº 1.179/2024: Médio (38 g a 47,99 g), Grande (48 g a 57,99 g), Extra (58 g a 67,99 g) e Jumbo (mínimo de 68 g).
+- Corrigida a equivalência matemática por dúzia para refletir a multiplicação exata dos limites unitários por 12; incluído aviso de que a classificação normativa é individual, por unidade, e não pela média da dúzia.
+- Removidas afirmações especulativas sobre idade das aves, espessura da casca, gema dupla e perfil produtivo como se fossem características das classes.
+- Incluídos detalhes interativos acessíveis, fechamento por botão, clique fora e tecla Escape, foco inicial no controle de fechar e retorno do foco ao botão acionador.
+- Adicionada referência ao PDF oficial disponibilizado pelo Ministério da Agricultura e Pecuária.
+- A página é acessível por URL direta; `noindex` não constitui autenticação nem controle de acesso.
+
+### Rastreabilidade
+- `GF-CODE-071` — página interna de classificação de ovos.
+- `GF-DOC-071` — documentação e validação normativa.
