@@ -209,3 +209,15 @@ O site está acessível pelo domínio personalizado com HTTPS: `https://www.gran
 
 ### Rastreabilidade
 - `GF-DOC-069` — documentação da configuração DNS, validação GitHub Pages e ativação HTTPS.
+
+
+## 2026-12-31 — Ativação da página Site em construção
+
+- Criada página temporária responsiva com a identidade visual da Granja Fernandes e a logo oficial existente.
+- A página inicial passou a exibir o aviso **Site em construção**.
+- Páginas internas conhecidas redirecionam imediatamente à página inicial de manutenção.
+- A página 404 também exibe a manutenção para caminhos HTML inexistentes.
+- Mantidos WhatsApp principal (41) 99266-9630 e e-mail contato@granjafernandes.com.br.
+- Aplicados metadados temporários `noindex, nofollow`.
+- Criado `docs/MANUTENCAO_SITE.md` com escopo, comportamento, limitações e procedimento de reversão.
+- Identificadores: `GF-CODE-070` e `GF-DOC-070`.
