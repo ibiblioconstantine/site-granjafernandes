@@ -41,7 +41,7 @@ Documento de acompanhamento da primeira versão do site publicada via GitHub Pag
 | 33 | Redes Sociais | Facebook oficial | Média | Pendente |
 | 34 | Legal | Política de Privacidade | Alta | Pendente |
 | 35 | Legal | Termos de Uso | Alta | Pendente |
-| 36 | Domínio | Domínio operacional e DNS | Média | Pendente |
+| 36 | Domínio | Domínio operacional e DNS | Média | Confirmado |
 | 37 | E-mail | Caixa postal institucional | Média | Em revisão |
 | 38 | Arquitetura | Estrutura final de páginas | Alta | Confirmado |
 | 39 | Identidade | Favicon | Baixa | Em revisão |
@@ -115,3 +115,5 @@ A matriz integral e atualizada permanece no repositório privado de controle do 
 - **67** — Catálogo / Estratégia comercial: removidos os preços dos pacotes de 06, 10, 12 e 20 ovos nas páginas Início e Nossos Ovos; cada opção agora exibe “Consulte o preço pelo WhatsApp” e mantém o CTA de contato. Valores de entrega não foram alterados. Status: **Confirmado**.
 
 - **68** — Atendimento / WhatsApp: atualizado o número principal de atendimento e vendas para **(41) 99266-9630** em todas as páginas públicas e no script central de geração dos links WhatsApp. Status: **Confirmado**.
+
+| 69 | Publicação / Domínio | Configuração do domínio personalizado e HTTPS | Conectar `granjafernandes.com.br` ao GitHub Pages e validar acesso seguro com e sem www. | DNS configurado no Registro.br; quatro registros A e um CNAME; domínio `www.granjafernandes.com.br` cadastrado no GitHub; DNS check successful; Enforce HTTPS ativado; usuário confirmou abertura dos dois endereços. | Alta | Concluído em 2026-12-31. Não houve alteração de conteúdo/layout do site. | Confirmado |
