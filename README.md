@@ -10,7 +10,7 @@ Versão estática da primeira implementação pública da Granja Fernandes — O
 - Domínio personalizado: `www.granjafernandes.com.br` (DNS validado no GitHub Pages; HTTPS habilitado; domínio com e sem `www` testado pelo usuário em 2026-12-31)
 - O arquivo `.nojekyll` desativa a interpretação Jekyll para esta versão estática.
 
-## Estrutura
+## Estado atual do site\n\nO site está temporariamente em modo de manutenção. Todos os acessos às páginas HTML exibem ou redirecionam para a página **Site em construção**. Consulte [docs/MANUTENCAO_SITE.md](docs/MANUTENCAO_SITE.md) para detalhes e procedimento de reabertura.\n\n## Estrutura
 - `index.html` — Home
 - `nossa-historia.html` — Nossa História
 - `nossos-ovos.html` — Nossos Ovos
