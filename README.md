@@ -18,6 +18,7 @@ Versão estática da primeira implementação pública da Granja Fernandes — O
 - `receitas.html` — Receitas e Dicas
 - `contato.html` — Contato, entrega e localização
 - `404.html` — página de erro
+- `guia-sanitario-aviario.html` — guia sanitário interno, acessível somente por URL direta e marcado como não indexável
 - `assets/css/style.css` — estilos globais
 - `assets/js/main.js` — navegação e links WhatsApp
 - `assets/images/` — logo e imagem principal
