@@ -122,3 +122,6 @@ A matriz integral e atualizada permanece no repositório privado de controle do 
 
 
 | 71 | Conteúdo interno / Classificação | Página de classificação de ovos por peso | Criar página independente, fora da navegação pública, com faixas conferidas na Portaria SDA/MAPA nº 1.179/2024. | `classificacao-ovos.html` criada; sem links no menu; metadados noindex/nofollow; limites do Anexo I conferidos; equivalência por dúzia identificada como cálculo auxiliar. | Média | Concluído em 2026-12-31. Página acessível por URL direta; não possui autenticação. | Confirmado |
+
+
+| 72 | Conteúdo interno / Sanidade avícola | Guia Sanitário Avícola — aves de postura | Criar página independente e oculta, com busca/filtros e fichas de revisão dos produtos citados. | `guia-sanitario-aviario.html` criada sem links na navegação; metadados noindex/nofollow/noarchive; doses e carências não validadas retiradas da apresentação operacional; aviso veterinário destacado; 16 produtos listados para conferência de bula. | Alta | Implantado em 2026-12-31. Acesso por URL direta; não possui senha ou autenticação. | Confirmado |
