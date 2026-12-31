@@ -238,3 +238,15 @@ O site está acessível pelo domínio personalizado com HTTPS: `https://www.gran
 ### Rastreabilidade
 - `GF-CODE-071` — página interna de classificação de ovos.
 - `GF-DOC-071` — documentação e validação normativa.
+
+
+## 2026-12-31 — Guia Sanitário Avícola (página interna)
+
+- Criada a página independente `guia-sanitario-aviario.html`, sem inclusão em menus, Home ou navegação pública.
+- Aplicados metadados `noindex, nofollow, noarchive` para solicitar aos mecanismos de busca que não indexem o conteúdo.
+- Mantidos os 16 produtos mencionados no material recebido, em uma tabela com busca, filtros e fichas modais.
+- Revisão de segurança editorial: removidas da apresentação operacional as doses e carências não verificadas. Os princípios ativos foram mantidos como informações preliminares e marcados para conferência da embalagem/bula.
+- Incluído aviso destacado de que a página não é prescrição veterinária e de que nenhuma dose ou carência para ovos foi validada.
+- Corrigidos aspectos de interação: botões com estado acessível, fechamento de modal por Escape/clique externo, retorno do foco e filtros funcionais.
+- A página não foi adicionada a menus, sitemap ou links da página inicial. O acesso é somente por URL direta; `noindex` não equivale a autenticação ou controle de acesso.
+- Identificador de rastreabilidade: `GF-CODE-072 / GF-DOC-072`.
