@@ -7,7 +7,7 @@ Versão estática da primeira implementação pública da Granja Fernandes — O
 - Fonte do GitHub Pages: `/` (raiz)
 - Arquivo de entrada: `index.html`
 - GitHub Pages: `https://ibiblioconstantine.github.io/site-granjafernandes/`
-- Domínio personalizado: configuração DNS/CNAME ainda pendente
+- Domínio personalizado: `www.granjafernandes.com.br` (DNS validado no GitHub Pages; HTTPS habilitado; domínio com e sem `www` testado pelo usuário em 2026-12-31)
 - O arquivo `.nojekyll` desativa a interpretação Jekyll para esta versão estática.
 
 ## Estrutura
