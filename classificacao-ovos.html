@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="googlebot" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Referência interna de classificação de ovos por peso individual conforme o Anexo I da Portaria SDA/MAPA nº 1.179/2024.">
+  <link rel="canonical" href="https://www.granjafernandes.com.br/classificacao-ovos.html">
+  <title>Classificação de Ovos — Referência Interna | Granja Fernandes</title>
+  <style>
+    :root {
+      --green: #3e6b27;
+      --green-dark: #3d2314;
+      --green-soft: #edf3e8;
+      --gold: #f3b21b;
+      --bg: #faf8ed;
+      --surface: #fff;
+      --text: #302b25;
+      --muted: #665547;
+      --border: #e5dfd1;
+      --radius: 12px;
+      --shadow: 0 4px 20px rgba(61, 35, 20, .08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .site-header {
+      color: #fff;
+      background: linear-gradient(135deg, var(--green-dark), var(--green));
+      padding: 2.4rem 1.25rem 3.25rem;
+    }
+    .container { width: min(1180px, 100% - 2rem); margin: 0 auto; }
+    .header-row {
+      display: flex; align-items: flex-end; justify-content: space-between;
+      flex-wrap: wrap; gap: 1.25rem;
+    }
+    .internal-tag {
+      display: inline-block; margin-bottom: .8rem; padding: .3rem .75rem;
+      border: 1px solid rgba(255,255,255,.35); border-radius: 999px;
+      background: rgba(255,255,255,.12); font-size: .74rem;
+      font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+    }
+    h1 { margin: 0 0 .45rem; font-size: clamp(1.55rem, 3vw, 2.25rem); line-height: 1.2; }
+    .subtitle { max-width: 720px; margin: 0; color: rgba(255,255,255,.9); }
+    .stats {
+      display: flex; flex-wrap: wrap; gap: 1rem; padding: .75rem 1rem;
+      border: 1px solid rgba(255,255,255,.25); border-radius: 10px;
+      background: rgba(255,255,255,.12); font-size: .85rem;
+    }
+    .stats strong { display: block; font-size: 1.15rem; }
+    main { margin-top: -1.8rem; padding-bottom: 3rem; }
+    .notice, .table-card, .note-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); box-shadow: var(--shadow);
+    }
+    .notice {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem;
+      align-items: center; margin-bottom: 1.25rem; padding: 1rem 1.2rem;
+      font-size: .9rem;
+    }
+    .notice strong { color: var(--green); }
+    .notice-pill {
+      padding: .25rem .65rem; border-radius: 999px;
+      color: var(--green-dark); background: var(--green-soft);
+      font-size: .78rem; font-weight: 700; white-space: nowrap;
+    }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; min-width: 650px; border-collapse: collapse; font-size: .92rem; }
+    th {
+      padding: .95rem 1rem; color: #fff; background: var(--green-dark);
+      text-align: left; font-size: .76rem; letter-spacing: .04em;
+      text-transform: uppercase; white-space: nowrap;
+    }
+    td { padding: 1rem; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: #f6f8f1; }
+    .class-label {
+      display: inline-flex; min-width: 96px; justify-content: center;
+      padding: .35rem .75rem; border: 1px solid transparent;
+      border-radius: 8px; font-weight: 750;
+    }
+    .medium { color: #475569; background: #f1f5f9; border-color: #cbd5e1; }
+    .large { color: #075985; background: #e0f2fe; border-color: #bae6fd; }
+    .extra { color: #166534; background: #dcfce7; border-color: #bbf7d0; }
+    .jumbo { color: #92400e; background: #fef3c7; border-color: #fde68a; }
+    .weight { color: var(--green); font-weight: 750; white-space: nowrap; }
+    .details-button, .primary-button {
+      padding: .48rem .8rem; border: 1px solid var(--green);
+      border-radius: 7px; color: var(--green-dark); background: #fff;
+      font: inherit; font-size: .82rem; font-weight: 700; cursor: pointer;
+    }
+    .details-button:hover, .primary-button:hover { color: #fff; background: var(--green); }
+    button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .notes {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem; margin-top: 1.5rem;
+    }
+    .note-card { padding: 1.25rem; border-top: 4px solid var(--green); }
+    .note-card h2 { margin: 0 0 .5rem; color: var(--green-dark); font-size: 1rem; }
+    .note-card p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .legal-note {
+      margin-top: 1.25rem; padding: 1rem 1.2rem; border-left: 4px solid var(--gold);
+      background: #fffdf6; color: var(--muted); font-size: .88rem;
+    }
+    .legal-note a { color: var(--green); overflow-wrap: anywhere; }
+    footer { padding: 1.4rem 1rem; border-top: 1px solid var(--border); background: #fff; color: var(--muted); text-align: center; font-size: .82rem; }
+    .modal {
+      position: fixed; inset: 0; z-index: 10; display: none; align-items: center;
+      justify-content: center; padding: 1rem; background: rgba(20,25,20,.62);
+    }
+    .modal.open { display: flex; }
+    .modal-panel {
+      width: min(520px, 100%); overflow: hidden; border: 1px solid var(--border);
+      border-radius: 16px; background: #fff; box-shadow: 0 20px 50px rgba(0,0,0,.25);
+    }
+    .modal-head {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem;
+      padding: 1.25rem 1.4rem; color: #fff; background: linear-gradient(135deg, var(--green-dark), var(--green));
+    }
+    .modal-kicker { margin-bottom: .25rem; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
+    .modal-title { font-size: 1.7rem; font-weight: 800; }
+    .close-button {
+      width: 36px; height: 36px; border: 0; border-radius: 8px;
+      color: #fff; background: rgba(255,255,255,.18); font-size: 1.35rem; cursor: pointer;
+    }
+    .modal-range { padding: 1rem 1.4rem; color: var(--green-dark); background: var(--green-soft); }
+    .modal-range span { display: block; font-size: .75rem; font-weight: 700; text-transform: uppercase; }
+    .modal-range strong { display: block; font-size: 1.25rem; }
+    .modal-content { padding: 1.25rem 1.4rem; color: var(--muted); }
+    .modal-content p { margin: 0 0 .75rem; }
+    .modal-content p:last-child { margin-bottom: 0; }
+    .modal-actions { display: flex; justify-content: flex-end; padding: 0 1.4rem 1.25rem; }
+    @media (max-width: 620px) {
+      .container { width: min(100% - 1.25rem, 1180px); }
+      .stats { width: 100%; justify-content: space-between; }
+      .notice { align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+    }
+    @media print {
+      body { background: #fff; }
+      .site-header { background: var(--green-dark) !important; print-color-adjust: exact; }
+      .notice, .details-button, .modal { display: none !important; }
+      .table-card, .note-card { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <div>
+        <div class="internal-tag">Uso interno • Granja Fernandes</div>
+        <h1>Classificação de ovos por peso</h1>
+        <p class="subtitle">Referência de classificação por peso individual, conforme o Anexo I da Portaria SDA/MAPA nº 1.179/2024.</p>
+      </div>
+      <div class="stats" aria-label="Resumo das classes">
+        <div><strong>4</strong> classes</div>
+        <div><strong>38 g</strong> peso mínimo</div>
+        <div><strong>68 g+</strong> Jumbo</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="notice">
+      <span>Selecione <strong>Ver detalhes</strong> para consultar cada faixa de peso.</span>
+      <span class="notice-pill">Referência normativa</span>
+    </div>
+
+    <section class="table-card" aria-label="Tabela de classificação de ovos">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Ordem</th>
+              <th>Classe</th>
+              <th>Peso por unidade</th>
+              <th>Equivalência matemática por dúzia*</th>
+              <th>Detalhes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1º</td><td><span class="class-label medium">Médio</span></td>
+              <td class="weight">38 g a 47,99 g</td><td>456 g a 575,88 g</td>
+              <td><button class="details-button" type="button" data-class="Médio">Ver detalhes</button></td>
+            </tr>
+            <tr>
+              <td>2º</td><td><span class="class-label large">Grande</span></td>
+              <td class="weight">48 g a 57,99 g</td><td>576 g a 695,88 g</td>
+              <td><button class="details-button" type="button" data-class="Grande">Ver detalhes</button></td>
+            </tr>
+            <tr>
+              <td>3º</td><td><span class="class-label extra">Extra</span></td>
+              <td class="weight">58 g a 67,99 g</td><td>696 g a 815,88 g</td>
+              <td><button class="details-button" type="button" data-class="Extra">Ver detalhes</button></td>
+            </tr>
+            <tr>
+              <td>4º</td><td><span class="class-label jumbo">Jumbo</span></td>
+              <td class="weight">A partir de 68 g</td><td>816 g ou mais</td>
+              <td><button class="details-button" type="button" data-class="Jumbo">Ver detalhes</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="notes" aria-label="Orientações complementares">
+      <article class="note-card">
+        <h2>1. Critério de classificação</h2>
+        <p>A classificação apresentada considera o peso de cada ovo individualmente. O peso total da dúzia é apenas uma multiplicação matemática e não substitui a classificação unitária prevista na norma.</p>
+      </article>
+      <article class="note-card">
+        <h2>2. Pesagem e controle interno</h2>
+        <p>Para controles de produção, registre o peso individual ou utilize equipamento de classificação calibrado. Não determine a classe de cada unidade apenas pelo peso médio da embalagem.</p>
+      </article>
+      <article class="note-card">
+        <h2>3. Conservação e embalagem</h2>
+        <p>Mantenha os ovos em ambiente limpo, seco e protegido de calor excessivo e luz solar direta. Utilize embalagens íntegras e adequadas ao tamanho dos ovos, evitando pressão e impactos durante o transporte.</p>
+      </article>
+    </section>
+
+    <div class="legal-note">
+      <strong>Nota normativa:</strong> os limites de peso acima reproduzem o Anexo I da Portaria SDA/MAPA nº 1.179/2024. As orientações complementares desta página são informativas e não substituem a legislação, os procedimentos do serviço de inspeção ou a avaliação técnica aplicável.
+      <br><br>
+      Fonte oficial: <a href="https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/suasa/regulamentos-tecnicos-de-identidade-e-qualidade-de-produtos-de-origem-animal-1/PORTARIASDA_MAPAN1.179DE5deSETEMBRODE2024PORTARIAOVO.pdf/%40%40download/file" target="_blank" rel="noopener noreferrer">Portaria SDA/MAPA nº 1.179/2024 — Ministério da Agricultura e Pecuária (PDF)</a>.
+    </div>
+  </main>
+
+  <footer>Granja Fernandes • Página informativa de uso interno • Não integra a navegação pública do site.</footer>
+
+  <div class="modal" id="classModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div><div class="modal-kicker">Classificação por peso</div><div class="modal-title" id="modalTitle">Classe</div></div>
+        <button class="close-button" type="button" id="closeModal" aria-label="Fechar janela">×</button>
+      </div>
+      <div class="modal-range"><span>Faixa de peso por unidade</span><strong id="modalRange"></strong></div>
+      <div class="modal-content" id="modalDescription"></div>
+      <div class="modal-actions"><button class="primary-button" type="button" id="closeModalFooter">Fechar</button></div>
+    </div>
+  </div>
+
+  <script>
+    const classInfo = {
+      'Médio': {
+        range: '38 g a 47,99 g',
+        description: 'Ovo com peso unitário mínimo de 38 g e máximo de 47,99 g. É a menor das quatro classes de ovos da categoria A indicadas no Anexo I.'
+      },
+      'Grande': {
+        range: '48 g a 57,99 g',
+        description: 'Ovo com peso unitário mínimo de 48 g e máximo de 57,99 g.'
+      },
+      'Extra': {
+        range: '58 g a 67,99 g',
+        description: 'Ovo com peso unitário mínimo de 58 g e máximo de 67,99 g.'
+      },
+      'Jumbo': {
+        range: '68 g ou mais',
+        description: 'Ovo com peso unitário mínimo de 68 g. A Portaria não estabelece limite máximo para esta classe no Anexo I.'
+      }
+    };
+
+    const modal = document.getElementById('classModal');
+    const title = document.getElementById('modalTitle');
+    const range = document.getElementById('modalRange');
+    const description = document.getElementById('modalDescription');
+    let previousFocus = null;
+
+    function openModal(name, trigger) {
+      const item = classInfo[name];
+      if (!item) return;
+      previousFocus = trigger || document.activeElement;
+      title.textContent = name;
+      range.textContent = item.range;
+      description.textContent = item.description;
+      modal.classList.add('open');
+      document.getElementById('closeModal').focus();
+    }
+
+    function closeModal() {
+      modal.classList.remove('open');
+      if (previousFocus && typeof previousFocus.focus === 'function') previousFocus.focus();
+    }
+
+    document.querySelectorAll('[data-class]').forEach((button) => {
+      button.addEventListener('click', () => openModal(button.dataset.class, button));
+    });
+    document.getElementById('closeModal').addEventListener('click', closeModal);
+    document.getElementById('closeModalFooter').addEventListener('click', closeModal);
+    modal.addEventListener('click', (event) => {
+      if (event.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && modal.classList.contains('open')) closeModal();
+    });
+  </script>
+</body>
+</html>
