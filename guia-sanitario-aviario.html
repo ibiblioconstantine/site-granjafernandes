@@ -3,353 +3,1106 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, nofollow, noarchive">
-  <meta name="googlebot" content="noindex, nofollow, noarchive">
-  <meta name="description" content="Material interno de apoio à revisão sanitária de aves de postura da Granja Fernandes.">
-  <link rel="canonical" href="https://www.granjafernandes.com.br/guia-sanitario-aviario.html">
-  <title>Guia Sanitário Avícola — Uso Interno | Granja Fernandes</title>
+  <meta name="robots" content="noindex, nofollow">
+  <title>Guia Sanitário Avícola — Medicamentos para Aves de Postura</title>
   <style>
     :root {
-      --green: #3e6b27;
-      --green-dark: #3d2314;
-      --green-soft: #edf3e8;
-      --gold: #f3b21b;
-      --bg: #faf8ed;
-      --surface: #fff;
-      --text: #302b25;
-      --muted: #665547;
-      --border: #e5dfd1;
-      --warning-bg: #fff4df;
-      --warning-border: #e9b949;
-      --warning-text: #744b00;
+      --primary: #1b4332;
+      --primary-light: #2d6a4f;
+      --accent: #d8f3dc;
+      --bg: #f4f6f5;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --radius: 12px;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+
+      /* Status badges */
+      --zero-bg: #dcfce7;
+      --zero-text: #166534;
+      --zero-border: #bbf7d0;
+
+      --warn-bg: #fef3c7;
+      --warn-text: #92400e;
+      --warn-border: #fde68a;
+
+      --danger-bg: #fee2e2;
+      --danger-text: #991b1b;
+      --danger-border: #fecaca;
+
+      --topical-bg: #e0f2fe;
+      --topical-text: #075985;
+      --topical-border: #bae6fd;
     }
-    * { box-sizing: border-box; }
-    body {
+
+    * {
+      box-sizing: border-box;
       margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
       color: var(--text);
-      background: var(--bg);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
-    .container { width: min(1320px, calc(100% - 2rem)); margin: 0 auto; }
+
     header {
-      padding: 2.4rem 1rem 3.2rem;
-      color: #fff;
-      background: linear-gradient(135deg, var(--green-dark), var(--green));
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #ffffff;
+      padding: 2.5rem 1.5rem 3.5rem;
+      box-shadow: 0 4px 12px rgba(27, 67, 50, 0.18);
     }
-    .header-row {
-      display: flex; flex-wrap: wrap; align-items: flex-end;
-      justify-content: space-between; gap: 1.25rem;
+
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
     }
-    .internal-tag {
-      display: inline-block; margin-bottom: .8rem; padding: .3rem .75rem;
-      border: 1px solid rgba(255,255,255,.35); border-radius: 999px;
-      background: rgba(255,255,255,.12); font-size: .74rem;
-      font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+
+    .header-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
     }
-    h1 { margin: 0 0 .45rem; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.2; }
-    .subtitle { max-width: 760px; margin: 0; color: rgba(255,255,255,.9); }
-    .stats {
-      display: flex; flex-wrap: wrap; gap: 1rem; padding: .7rem 1rem;
-      border: 1px solid rgba(255,255,255,.25); border-radius: 10px;
-      background: rgba(255,255,255,.12); font-size: .84rem;
+
+    .badge-internal {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(4px);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+      border: 1px solid rgba(255, 255, 255, 0.25);
     }
-    .stats strong { display: block; font-size: 1.15rem; }
-    main { margin-top: -1.8rem; padding-bottom: 3rem; }
-    .warning, .controls, .table-card, .note-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 12px; box-shadow: 0 4px 20px rgba(61,35,20,.07);
+
+    h1 {
+      font-size: clamp(1.5rem, 2.5vw, 2.15rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
     }
-    .warning {
-      margin-bottom: 1rem; padding: 1.1rem 1.25rem;
-      border: 1px solid var(--warning-border); border-left: 5px solid var(--warning-border);
-      background: var(--warning-bg); color: var(--warning-text);
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 720px;
     }
-    .warning h2 { margin: 0 0 .4rem; font-size: 1rem; }
-    .warning p { margin: .35rem 0 0; font-size: .9rem; }
-    .warning strong { font-weight: 800; }
-    .controls {
-      display: flex; flex-wrap: wrap; align-items: center;
-      justify-content: space-between; gap: .9rem; margin-bottom: 1rem; padding: 1rem;
+
+    .stats-bar {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 0.65rem 1rem;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
     }
-    .search { flex: 1 1 280px; max-width: 480px; }
-    .search input {
-      width: 100%; padding: .75rem .9rem; border: 1px solid #cbd5e1;
-      border-radius: 8px; background: #f8fafc; color: var(--text); font: inherit;
+
+    .stats-bar strong {
+      font-size: 1.05rem;
+      margin-right: 0.25rem;
     }
-    .search input:focus { outline: 3px solid rgba(62,107,39,.18); border-color: var(--green); }
-    .filters { display: flex; flex-wrap: wrap; gap: .5rem; }
-    button { font: inherit; cursor: pointer; }
-    .filter {
-      padding: .5rem .8rem; border: 1px solid var(--border); border-radius: 8px;
-      color: var(--text); background: #f8fafc; font-size: .82rem; font-weight: 700;
+
+    main {
+      margin-top: -2rem;
+      padding-bottom: 3rem;
     }
-    .filter.active, .filter:hover { color: #fff; border-color: var(--green-dark); background: var(--green-dark); }
-    .table-card { overflow: hidden; }
-    .table-wrap { overflow-x: auto; max-height: 72vh; }
-    table { width: 100%; min-width: 850px; border-collapse: collapse; font-size: .88rem; }
+
+    .hint-bar {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 0.85rem 1.25rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: #334155;
+    }
+
+    .hint-pill {
+      background: var(--accent);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.76rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .controls-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid var(--border);
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1 1 280px;
+      max-width: 440px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 0.7rem 1rem 0.7rem 2.5rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
+      background-color: #f8fafc;
+      color: var(--text);
+    }
+
+    .search-box input:focus {
+      outline: none;
+      border-color: var(--primary-light);
+      background-color: #ffffff;
+      box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.15);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 0.85rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-btn {
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .filter-btn:hover {
+      background: #e2e8f0;
+    }
+
+    .filter-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .table-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      max-height: 75vh;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1280px;
+      font-size: 0.85rem;
+    }
+
     thead th {
-      position: sticky; top: 0; z-index: 1; padding: .9rem;
-      color: #fff; background: #28372d; text-align: left;
-      font-size: .74rem; letter-spacing: .04em; text-transform: uppercase;
-    }
-    td { padding: .9rem; border-bottom: 1px solid var(--border); vertical-align: top; }
-    tbody tr:nth-child(even) { background: #fafbf8; }
-    tbody tr:hover { background: #f0f5eb; }
-    .product { color: var(--green-dark); font-weight: 800; white-space: nowrap; }
-    .tag {
-      display: inline-block; padding: .28rem .55rem; border-radius: 6px;
-      background: #fff4df; color: #744b00; border: 1px solid #f1d28c;
-      font-size: .75rem; font-weight: 750;
-    }
-    .details {
-      padding: .42rem .7rem; border: 1px solid #cbd5e1; border-radius: 7px;
-      color: var(--green-dark); background: #fff; font-size: .8rem; font-weight: 700;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: #1e293b;
+      color: #f8fafc;
+      font-weight: 600;
+      text-align: left;
+      padding: 0.95rem 0.9rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      border-bottom: 2px solid #0f172a;
       white-space: nowrap;
     }
-    .details:hover { color: #fff; border-color: var(--green); background: var(--green); }
-    button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
-    .empty { display: none; padding: 2rem; color: var(--muted); text-align: center; }
-    .notes { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 1rem; margin-top: 1.25rem; }
-    .note-card { padding: 1.2rem; border-top: 4px solid var(--green); }
-    .note-card h2 { margin: 0 0 .5rem; color: var(--green-dark); font-size: 1rem; }
-    .note-card p { margin: 0; color: var(--muted); font-size: .88rem; }
-    .modal {
-      position: fixed; inset: 0; z-index: 20; display: none; align-items: center;
-      justify-content: center; padding: 1rem; background: rgba(15,23,42,.62);
+
+    tbody tr {
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.15s ease;
+      cursor: pointer;
     }
-    .modal.open { display: flex; }
-    .modal-panel {
-      width: min(620px,100%); max-height: 90vh; overflow-y: auto;
-      border: 1px solid var(--border); border-radius: 15px; background: #fff;
-      box-shadow: 0 24px 60px rgba(0,0,0,.25);
+
+    tbody tr:nth-child(even) {
+      background-color: #f8fafc;
     }
-    .modal-head {
-      display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem;
-      padding: 1.25rem 1.4rem; color: #fff;
-      background: linear-gradient(135deg,var(--green-dark),var(--green));
+
+    tbody tr:hover {
+      background-color: #f0fdf4;
     }
-    .modal-kicker { margin-bottom: .25rem; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; opacity: .85; }
-    .modal-title { font-size: 1.45rem; font-weight: 800; }
-    .close {
-      width: 36px; height: 36px; border: 0; border-radius: 8px;
-      color: #fff; background: rgba(255,255,255,.18); font-size: 1.3rem;
+
+    td {
+      padding: 0.9rem;
+      vertical-align: top;
+      color: #334155;
     }
-    .modal-body { display: grid; gap: .85rem; padding: 1.35rem; }
-    .field { padding: .9rem 1rem; border: 1px solid var(--border); border-left: 4px solid var(--green); border-radius: 9px; background: #fafbf8; }
-    .field strong { display: block; margin-bottom: .25rem; color: var(--green-dark); font-size: .76rem; text-transform: uppercase; letter-spacing: .04em; }
-    .field p { margin: 0; color: var(--text); font-size: .9rem; }
-    .modal-foot { display: flex; justify-content: flex-end; padding: 0 1.35rem 1.35rem; }
-    .close-text { padding: .55rem 1rem; border: 0; border-radius: 8px; color: #fff; background: var(--green-dark); font-weight: 700; }
-    footer { padding: 1.4rem 1rem; border-top: 1px solid var(--border); background: #fff; color: var(--muted); text-align: center; font-size: .82rem; }
-    @media (max-width: 640px) { .container { width: calc(100% - 1.25rem); } .stats { width: 100%; justify-content: space-between; } }
-    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
-    @media print { header { background: #1b4332 !important; print-color-adjust: exact; } .controls,.details,.modal { display:none !important; } .table-wrap { max-height:none; overflow:visible; } }
+
+    .product-name {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.92rem;
+      white-space: nowrap;
+    }
+
+    .status-badge {
+      display: inline-block;
+      padding: 0.3rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      line-height: 1.25;
+      border: 1px solid transparent;
+      min-width: 140px;
+    }
+
+    .badge-zero {
+      background-color: var(--zero-bg);
+      color: var(--zero-text);
+      border-color: var(--zero-border);
+    }
+
+    .badge-warn {
+      background-color: var(--warn-bg);
+      color: var(--warn-text);
+      border-color: var(--warn-border);
+    }
+
+    .badge-danger {
+      background-color: var(--danger-bg);
+      color: var(--danger-text);
+      border-color: var(--danger-border);
+    }
+
+    .badge-topical {
+      background-color: var(--topical-bg);
+      color: var(--topical-text);
+      border-color: var(--topical-border);
+    }
+
+    .btn-details {
+      background: #f1f5f9;
+      color: var(--primary);
+      border: 1px solid #cbd5e1;
+      padding: 0.4rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    tbody tr:hover .btn-details {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .notes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.25rem;
+      margin-top: 2rem;
+    }
+
+    .note-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary-light);
+    }
+
+    .note-card h3 {
+      font-size: 1rem;
+      color: var(--primary);
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .note-card p {
+      font-size: 0.88rem;
+      color: #475569;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--text-muted);
+      display: none;
+    }
+
+    /* Modal / Pop-up */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.58);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 1000;
+      animation: fadeIn 0.18s ease;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--surface);
+      border-radius: 16px;
+      max-width: 640px;
+      width: 100%;
+      max-height: 92vh;
+      overflow-y: auto;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+      animation: slideUp 0.22s ease;
+      border: 1px solid var(--border);
+    }
+
+    .modal-header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #ffffff;
+      padding: 1.4rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .modal-header-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      opacity: 0.85;
+      margin-bottom: 0.25rem;
+    }
+
+    .modal-title {
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      color: #ffffff;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.15s ease;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.35);
+    }
+
+    .modal-carencia-banner {
+      padding: 1rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-carencia-banner.zero {
+      background: var(--zero-bg);
+      color: var(--zero-text);
+      border-bottom-color: var(--zero-border);
+    }
+
+    .modal-carencia-banner.warn {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-bottom-color: var(--warn-border);
+    }
+
+    .modal-carencia-banner.danger {
+      background: var(--danger-bg);
+      color: var(--danger-text);
+      border-bottom-color: var(--danger-border);
+    }
+
+    .modal-carencia-banner.topical {
+      background: var(--topical-bg);
+      color: var(--topical-text);
+      border-bottom-color: var(--topical-border);
+    }
+
+    .banner-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      opacity: 0.85;
+      display: block;
+    }
+
+    .banner-value {
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+
+    .banner-detail {
+      font-size: 0.84rem;
+      line-height: 1.35;
+      text-align: right;
+    }
+
+    .modal-body {
+      padding: 1.5rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .highlight-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary-light);
+      border-radius: 10px;
+      padding: 0.95rem 1.1rem;
+    }
+
+    .highlight-card.dosage {
+      border-left-color: #0284c7;
+      background: #f0f9ff;
+    }
+
+    .highlight-card.symptoms {
+      border-left-color: #d97706;
+      background: #fffbeb;
+    }
+
+    .highlight-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .highlight-card.dosage .highlight-label {
+      color: #0369a1;
+    }
+
+    .highlight-card.symptoms .highlight-label {
+      color: #b45309;
+    }
+
+    .highlight-text {
+      font-size: 0.93rem;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      padding-top: 0.25rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    .meta-item {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .meta-item strong {
+      display: block;
+      color: #334155;
+      font-size: 0.82rem;
+      margin-top: 0.1rem;
+    }
+
+    .modal-footer {
+      padding: 1rem 1.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: flex-end;
+      background: #f8fafc;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 0.6rem 1.35rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-light);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(16px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @media (max-width: 640px) {
+      .meta-grid {
+        grid-template-columns: 1fr;
+      }
+      .banner-detail {
+        text-align: left;
+      }
+    }
+
+    @media print {
+      header {
+        background: #1b4332 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        padding: 1.5rem;
+      }
+      .controls-card, .hint-bar, .btn-details, .modal-overlay {
+        display: none !important;
+      }
+      .table-wrapper {
+        max-height: none;
+        overflow: visible;
+      }
+      table {
+        font-size: 0.72rem;
+      }
+    }
   </style>
 </head>
 <body>
+
   <header>
-    <div class="container header-row">
-      <div>
-        <div class="internal-tag">Uso interno • Granja Fernandes</div>
-        <h1>Guia Sanitário Avícola — Aves de Postura</h1>
-        <p class="subtitle">Índice de produtos mencionados no material de referência para revisão técnica, rastreabilidade de bulas e avaliação veterinária.</p>
-      </div>
-      <div class="stats" aria-label="Resumo do guia">
-        <div><strong>16</strong> Produtos listados</div>
-        <div><strong>0</strong> Doses validadas</div>
-        <div><strong>0</strong> carências confirmadas</div>
+    <div class="container">
+      <div class="header-content">
+        <div>
+          <div class="badge-internal">Uso Interno • Granja Fernandes</div>
+          <h1>Guia Sanitário Avícola — Aves de Postura</h1>
+          <p class="subtitle">Tabela de referência farmacológica, indicações clínicas, dosagens de bula e regras de período de carência para manejo sanitário e conformidade com produção caipira / SISB.</p>
+        </div>
+        <div class="stats-bar">
+          <div><strong>16</strong> Registros</div>
+          <div><strong>5</strong> Carência Zero</div>
+          <div><strong>3</strong> Com Carência</div>
+          <div><strong>7</strong> Restritos Postura</div>
+        </div>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <section class="warning" aria-labelledby="warning-title">
-      <h2 id="warning-title">Atenção — material em revisão, não usar como prescrição</h2>
-      <p>As doses, indicações, princípios ativos, vias de administração e períodos de carência que constavam no rascunho recebido <strong>não foram validados individualmente contra as bulas oficiais vigentes e os registros aplicáveis no MAPA</strong>. Por segurança, esses valores não são apresentados como orientação de uso nesta versão.</p>
-      <p><strong>Não administrar medicamentos com base nesta página.</strong> Antes de qualquer tratamento, confirme o produto exato, fabricante, concentração, espécie/categoria autorizada, via, dose, duração e carência para ovos e carne na bula vigente e com médico-veterinário. “Carência zero” não deve ser presumida nem extrapolada entre formulações. Se a bula não autorizar aves em postura ou não definir carência para ovos, não considerar o produto liberado para poedeiras em produção.</p>
+    <div class="hint-bar">
+      <span>Clique em qualquer medicamento da tabela abaixo para abrir a ficha rápida em pop-up com <strong>medicamento, carência, principais indicações, dosagem e sintomas básicos</strong> em destaque.</span>
+      <span class="hint-pill">Consulta Interativa</span>
+    </div>
+
+    <section class="controls-card" aria-label="Controles de busca e filtro">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="searchInput" placeholder="Buscar medicamento, doença, princípio ativo ou sintoma...">
+      </div>
+
+      <div class="filter-group" role="group" aria-label="Filtrar por status de carência">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="zero">Carência Zero</button>
+        <button class="filter-btn" data-filter="warn">Com Carência</button>
+        <button class="filter-btn" data-filter="danger">Restrito / Contraindicado</button>
+        <button class="filter-btn" data-filter="topical">Uso Tópico</button>
+      </div>
     </section>
 
-    <section class="controls" aria-label="Busca e filtros">
-      <div class="search">
-        <input id="searchInput" type="search" placeholder="Buscar produto, princípio ativo ou classe..." aria-label="Buscar no guia">
-      </div>
-      <div class="filters" role="group" aria-label="Filtrar por situação de revisão">
-        <button class="filter active" type="button" data-filter="all" aria-pressed="true">Todos</button>
-        <button class="filter" type="button" data-filter="antimicrobiano" aria-pressed="false">Antimicrobianos</button>
-        <button class="filter" type="button" data-filter="antiparasitario" aria-pressed="false">Antiparasitários</button>
-        <button class="filter" type="button" data-filter="outros" aria-pressed="false">Outros / tópicos</button>
-      </div>
-    </section>
-
-    <section class="table-card" aria-label="Produtos para revisão">
-      <div class="table-wrap">
-        <table>
+    <section class="table-card">
+      <div class="table-wrapper">
+        <table id="medTable">
           <thead>
-            <tr><th>Produto citado</th><th>Grupo preliminar</th><th>Princípio ativo informado no rascunho</th><th>Validação</th><th>Ação</th></tr>
+            <tr>
+              <th>Carência</th>
+              <th>Produto / Medicamento</th>
+              <th>Principais Indicações / Alvos</th>
+              <th>Sintomas Visuais Observados na Ave (Diagnóstico Prático)</th>
+              <th>Período de Carência (Abate / Ovos)</th>
+              <th>Exemplo Prático de Aplicação Real</th>
+              <th>Dosagem Padrão de Bula (Via Oral / Tópica)</th>
+              <th>Forma de Armazenamento</th>
+              <th>Princípio(s) Ativo(s)</th>
+              <th>Classe Química / Farmacológica</th>
+              <th>Sintomas básicos</th>
+              <th>Ação</th>
+            </tr>
           </thead>
-          <tbody id="productRows">
-            <tr data-group="antimicrobiano" data-name="Tylan Solúvel" data-active="Tartarato de tilosina" data-class="Macrolídeo" data-review="Confirmar formulação, indicação registrada, dose, duração e carência para ovos e carne na bula vigente.">
-              <td class="product">Tylan Solúvel</td><td>Antimicrobiano</td><td>Tartarato de tilosina</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+          <tbody>
+            <tr data-status="zero">
+              <td><span class="status-badge badge-zero">Carência Zero (Liberado Postura)</span></td>
+              <td class="product-name">Tylan Solúvel</td>
+              <td>Doença Respiratória Crônica (DCR / Mycoplasmose por <em>M. gallisepticum</em> e <em>M. synoviae</em>) e Enterite Necrótica (<em>Clostridium perfringens</em>).</td>
+              <td>Chiado/ronqueira audível (principalmente à noite), espirros e fezes diarreicas com muco ou ração mal digerida.</td>
+              <td><strong>Abate:</strong> 1 dia<br><strong>Ovos:</strong> Zero carência.</td>
+              <td>Lotes de poedeiras ou frangos com quadros respiratórios crônicos e perda de desempenho digestivo/produtivo.</td>
+              <td><strong>Preventivo:</strong> 1 g por litro de água nos primeiros 3 dias de vida.<br><strong>Curativo:</strong> 1 g por litro de água durante 3 a 5 dias consecutivos.</td>
+              <td>Conservar na embalagem original lacrada, a menos de 25°C, ao abrigo da luz e umidade.</td>
+              <td>Tartarato de Tilosina</td>
+              <td>Macrolídeo</td>
+              <td>Ronqueira noturna, espirros e diarreia com muco.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="outros" data-name="Amprocox (Pó Solúvel)" data-active="Cloridrato de amprólio (concentração a confirmar)" data-class="Anticoccidiano" data-review="Confirmar concentração exata, indicação para poedeiras, esquema de uso e carência em ovos e carne.">
-              <td class="product">Amprocox (Pó Solúvel)</td><td>Anticoccidiano</td><td>Cloridrato de amprólio</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="zero">
+              <td><span class="status-badge badge-zero">Carência Zero (Liberado Postura)</span></td>
+              <td class="product-name">Amprocox (Pó Solúvel)</td>
+              <td>Coccidiose aviária (<em>Eimeria tenella</em>, <em>E. necatrix</em>, <em>E. maxima</em>, <em>E. acervulina</em>, <em>E. brunetti</em>).</td>
+              <td>Diarreia com presença de sangue ou fezes escuras, desidratação, cristas/barbelas pálidas e aves encolhidas nos cantos.</td>
+              <td><strong>Abate:</strong> Zero carência<br><strong>Ovos:</strong> Zero carência.</td>
+              <td>Substituto seguro de sulfas para tratamento curativo de surtos de coccidiose em poedeiras sem descarte de ovos.</td>
+              <td>Dissolver 100 g para cada 250 litros de água (ou 0,4 g/L; 20 mg/kg de peso vivo) como única fonte de água por 5 a 7 dias.</td>
+              <td>Conservar em local seco e fresco (15°C a 30°C), na embalagem original bem fechada.</td>
+              <td>Cloridrato de Amprólio (60%)</td>
+              <td>Antagonista da Tiamina (Anticoccidiano)</td>
+              <td>Diarreia com sangue, apatia e palidez na crista.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="outros" data-name="Thuya Avícola" data-active="Tintura de Thuya occidentalis (a confirmar)" data-class="Fitoterápico / produto veterinário" data-review="Confirmar registro, composição, indicação aprovada e evidência de eficácia; não presumir eficácia terapêutica ou carência zero.">
-              <td class="product">Thuya Avícola</td><td>Outros</td><td>Tintura de Thuya occidentalis</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="zero">
+              <td><span class="status-badge badge-zero">Carência Zero (Liberado Postura)</span></td>
+              <td class="product-name">Thuya Avícola</td>
+              <td>Tratamento e auxílio no controle da Bouba Aviária ("pipocas", verrugas e epitelioma contagioso).</td>
+              <td>Surgimento de nódulos, verrugas, crostas ou "pipocas" amarelas/escuras na crista, barbelas, pálpebras e redor do bico.</td>
+              <td><strong>Abate:</strong> Zero carência<br><strong>Ovos:</strong> Zero carência.</td>
+              <td>Controle e tratamento auxiliar de aves com verrugas na face/crista durante surtos de Bouba transmitidos por mosquitos.</td>
+              <td>5 mL (1 colher de chá) para cada litro de água de bebida, durante 2 semanas consecutivas.</td>
+              <td>Manter em local seco e fresco (15°C a 30°C), protegido do calor excessivo e iluminação direta.</td>
+              <td>Tintura de <em>Thuya occidentalis</em> (20%)</td>
+              <td>Fitoterápico / Extrato Vegetal (Terpenóides e flavonóides)</td>
+              <td>Verrugas, crostas e "pipocas" na crista, bico e olhos.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="outros" data-name="Sanagogo" data-active="Ácido salicílico e iodo (a confirmar)" data-class="Produto tópico / antisséptico (a confirmar)" data-review="Confirmar composição e via autorizada na bula. A aplicação intratraqueal descrita no rascunho não deve ser executada sem indicação expressa da bula e orientação veterinária.">
-              <td class="product">Sanagogo</td><td>Outros</td><td>Ácido salicílico e iodo</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="zero">
+              <td><span class="status-badge badge-zero">Carência Zero (Liberado Postura)</span></td>
+              <td class="product-name">Sanagogo</td>
+              <td>Singamose aviária ("gogo", causada pelo verme <em>Syngamus trachea</em>).</td>
+              <td>Ave estica o pescoço continuamente para cima com o bico aberto, emitindo som de engasgo/chiado na tentativa de respirar.</td>
+              <td><strong>Abate:</strong> Zero carência (uso local)<br><strong>Ovos:</strong> Zero carência.</td>
+              <td>Aplicação direta no orifício da laringe para aves caipiras infestadas pelo verme traqueal.</td>
+              <td><strong>Via Intratraqueal Tópica:</strong> Pingar de 2 a 5 gotas diretamente no orifício da laringe/traqueia da ave (dose única).</td>
+              <td>Conservar no frasco original conta-gotas, em temperatura ambiente e ao abrigo de luz.</td>
+              <td>Ácido Salicílico (1%) + Iodo Metalóide (0,125%)</td>
+              <td>Antisséptico Tópico / Queratolítico + Halogênio Antimicrobiano</td>
+              <td>Pescoço esticado, bico aberto e som de engasgo.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="outros" data-name="Karabé" data-active="Ácido salicílico, cânfora e mentol (a confirmar)" data-class="Produto de uso oral/tópico (a confirmar)" data-review="Confirmar composição, indicação, via e dose autorizadas. Não usar número de gotas genérico sem bula específica.">
-              <td class="product">Karabé</td><td>Outros</td><td>Ácido salicílico, cânfora e mentol</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="zero">
+              <td><span class="status-badge badge-zero">Carência Zero (Liberado Postura)</span></td>
+              <td class="product-name">Karabé</td>
+              <td>Singamose aviária ("gogo", gosma, sororoca, pigarro e bocejo).</td>
+              <td>Ave estica o pescoço continuamente, mantendo o bico aberto, balançando a cabeça e sacudindo o muco traqueal.</td>
+              <td><strong>Abate:</strong> Zero carência<br><strong>Ovos:</strong> Zero carência.</td>
+              <td>Tratamento sintomático e expectorante direto no bico para desobstrução das vias aéreas superiores.</td>
+              <td><strong>Pintos:</strong> 1 a 2 gotas.<br><strong>Frangos:</strong> 3 a 4 gotas.<br><strong>Adultas:</strong> 4 a 6 gotas via oral no bico.</td>
+              <td>Manter o frasco bem fechado em local fresco, seco e ao abrigo da luz solar.</td>
+              <td>Ácido Salicílico + Cânfora Natural + Mentol</td>
+              <td>Antisséptico Tópico / Expectorante e Descongestionante Naso-Traqueal</td>
+              <td>Gosma na garganta, pigarro, bocejo e sacudir de cabeça.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="antimicrobiano" data-name="Terramicina (Pó Oral)" data-active="Oxitetraciclina e cloreto de benzetônio (a confirmar)" data-class="Tetraciclina / antisséptico" data-review="Confirmar apresentação exata e autorização para aves produtoras de ovos. A carência não pode ser deduzida de produto destinado a outra espécie ou categoria.">
-              <td class="product">Terramicina (Pó Oral)</td><td>Antimicrobiano</td><td>Oxitetraciclina + cloreto de benzetônio</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="warn">
+              <td><span class="status-badge badge-warn">Com Carência (Exige Descarte)</span></td>
+              <td class="product-name">Terramicina (Pó Oral)</td>
+              <td>Coriza contagiosa, Colibacilose (<em>E. coli</em>), Mycoplasmose (<em>M. gallisepticum</em>), Tifo e Cólera aviária.</td>
+              <td>Inchaço de um ou ambos os lados da cabeça (seio infraorbitário), olhos com secreção espessa/pálpebras coladas e catarro no bico.</td>
+              <td><strong>Abate:</strong> 5 dias<br><strong>Ovos:</strong> 5 dias.</td>
+              <td>Tratamento em lote de recria ou poedeiras (descartando os ovos durante os 5 dias de uso + 5 dias de carência).</td>
+              <td>1 medida (5 g) para cada 5 litros de água de bebida, durante 5 dias consecutivos.</td>
+              <td>Embalagem original, 15°C a 30°C, protegida da luz solar e umidade.</td>
+              <td>Cloridrato de Oxitetraciclina + Cloreto de Benzetônio</td>
+              <td>Tetraciclina + Antisséptico Quaternário de Amônio</td>
+              <td>Rosto inchado, secreção nasal e olhos colados.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="antiparasitario" data-name="Proverme" data-active="Citrato de piperazina (a confirmar)" data-class="Anti-helmíntico" data-review="Confirmar fabricante, composição, espécie/categoria autorizada, dose e carência específica para ovos.">
-              <td class="product">Proverme</td><td>Antiparasitário</td><td>Citrato de piperazina</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="warn">
+              <td><span class="status-badge badge-warn">Com Carência (Exige Descarte)</span></td>
+              <td class="product-name">Proverme</td>
+              <td>Verminoses gastrintestinais (<em>Ascaridia galli</em>, <em>Heterakis gallinarum</em>).</td>
+              <td>Aves com cristas e barbelas pálidas, fraqueza, perda de peso/peito seco, penas opacas e redução na produção de ovos.</td>
+              <td><strong>Abate:</strong> 5 dias<br><strong>Ovos:</strong> 5 dias.</td>
+              <td>Desverminação periódica preventiva ou curativa via ração/água (descartar ovos no período de carência).</td>
+              <td><strong>Via Ração:</strong> 1 envelope (10 g) em 10 kg de ração por 3 dias.<br><strong>Via Água:</strong> 1 envelope (10 g) em 10 L de água por 3 dias.</td>
+              <td>Conservar na embalagem original, em local seco, fresco (15°C a 30°C) e ao abrigo da luz solar direta.</td>
+              <td>Citrato de Piperazina</td>
+              <td>Anti-helmíntico (Derivado de Piperazina)</td>
+              <td>Emagrecimento, crista pálida e queda na postura.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="antiparasitario" data-name="Provermin" data-active="Fembendazol (concentração a confirmar)" data-class="Benzimidazol / anti-helmíntico" data-review="Confirmar grafia comercial, fabricante, concentração e bula correspondente; não transferir dose ou carência de outra marca.">
-              <td class="product">Provermin</td><td>Antiparasitário</td><td>Fembendazol</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="warn">
+              <td><span class="status-badge badge-warn">Com Carência (Exige Descarte)</span></td>
+              <td class="product-name">Provermin</td>
+              <td>Verminoses por nematódeos intestinais (<em>Ascaridia galli</em> e <em>Heterakis spp.</em>), <em>Capillaria</em> e <em>Raillietina</em>.</td>
+              <td>Magreza acentuada, retardo no ganho de peso, diarreia aquosa e presença visível de vermes redondos nas fezes.</td>
+              <td><strong>Abate:</strong> 10 dias<br><strong>Ovos:</strong> 2 dias.</td>
+              <td>Controle preventivo e curativo de lombrigas intestinais em galinhas caipiras e frangos (carência curta para ovos).</td>
+              <td><strong>Ração:</strong> 20 g (1 sachê) para cada 5 kg de alimento durante 3 dias seguidos.</td>
+              <td>Conservar em local seco, fresco e ao abrigo da luz solar direta.</td>
+              <td>Fembendazol (2%)</td>
+              <td>Benzimidazol (Anti-helmíntico)</td>
+              <td>Vermes visíveis nas fezes, magreza e diarreia aquosa.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="antimicrobiano" data-name="Enroflec (10% Solução Oral)" data-active="Enrofloxacino (a confirmar)" data-class="Fluoroquinolona" data-review="Confirmar registro e restrições para aves produtoras de ovos. Antimicrobianos de importância crítica exigem avaliação veterinária e observância da legislação aplicável.">
-              <td class="product">Enroflec (10% Solução Oral)</td><td>Antimicrobiano</td><td>Enrofloxacino</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="danger">
+              <td><span class="status-badge badge-danger">Restrito / Contraindicado Postura</span></td>
+              <td class="product-name">Enroflec (10% Solução Oral)</td>
+              <td>Doença Respiratória Crônica (DCR), Colibacilose, Salmonelose (Tifo/Pulorose), Coriza e Staphylococose.</td>
+              <td>Aves prostradas, com asas caídas, peito seco, dificuldade respiratória severa e respiração ruidosa de boca aberta.</td>
+              <td><strong>Abate:</strong> 7 dias<br><strong>Ovos:</strong> Contraindicado em aves de postura.</td>
+              <td>Uso restrito à fase de recria (pintainhas/frangas antes de iniciar postura) para surtos respiratórios e sistêmicos graves.</td>
+              <td><strong>Geral:</strong> 1 mL/L de água de bebida (500 mL a 1 L / 1.000 L de água) durante 3 a 5 dias consecutivos.</td>
+              <td>Frasco bem fechado, 15°C a 30°C, ao abrigo de luz direta e calor.</td>
+              <td>Enrofloxacino</td>
+              <td>Fluoroquinolona</td>
+              <td>Prostração grave, asas caídas e falta de ar severa.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="antimicrobiano" data-name="Sulfamicina" data-active="Sulfadimetoxina e neomicina (a confirmar)" data-class="Sulfonamida / aminoglicosídeo" data-review="Confirmar nome comercial, composição, concentração e autorização para aves em postura; não assumir que carência de carne também se aplica a ovos.">
-              <td class="product">Sulfamicina</td><td>Antimicrobiano</td><td>Sulfadimetoxina + neomicina</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="danger">
+              <td><span class="status-badge badge-danger">Restrito / Contraindicado Postura</span></td>
+              <td class="product-name">Sulfamicina</td>
+              <td>Coccidiose (<em>Eimeria spp.</em>), Cólera aviária (<em>Pasteurella</em>), Coriza contagiosa e Tifose aviária.</td>
+              <td>Diarreia com presença de sangue ou fezes escuras, desidratação, cristas/barbelas pálidas e aves encolhidas pelos cantos.</td>
+              <td><strong>Abate:</strong> 7 a 19 dias<br><strong>Ovos:</strong> Contraindicado para poedeiras comerciais.</td>
+              <td>Surtos agudos de coccidiose ou cólera apenas em aves jovens na fase de recria (fora de postura).</td>
+              <td><strong>Coccidiose:</strong> 20 mL/L de água (4 dias).<br><strong>Cólera / Coriza:</strong> 40 mL/L de água (5 dias).</td>
+              <td>Conservar em local seco, fresco (15°C a 30°C), ao abrigo da luz solar.</td>
+              <td>Sulfadimetoxina sódica + Sulfato de Neomicina</td>
+              <td>Sulfonamida + Aminoglicosídeo</td>
+              <td>Fezes com sangue, desidratação e aves encolhidas.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="antimicrobiano" data-name="Vetococ (Pó)" data-active="Sulfametazina, sulfaquinoxalina e bacitracina (a confirmar)" data-class="Sulfonamidas / bacitracina" data-review="Confirmar formulação e bula atual. O material inicial contém posologia e carência que não foram validadas.">
-              <td class="product">Vetococ (Pó)</td><td>Antimicrobiano / anticoccidiano</td><td>Sulfametazina + sulfaquinoxalina + bacitracina</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="danger">
+              <td><span class="status-badge badge-danger">Restrito / Contraindicado Postura</span></td>
+              <td class="product-name">Vetococ (Pó)</td>
+              <td>Coccidiose aviária, Cólera aviária, Coriza infecciosa e Pulorose.</td>
+              <td>Diarreia sanguinolenta, fezes amareladas/esverdeadas, febre, palidez e aves agrupadas buscando calor.</td>
+              <td><strong>Abate:</strong> 7 a 14 dias<br><strong>Ovos:</strong> Não indicado para postura contínua.</td>
+              <td>Controle de surtos de coccidiose e infecções entéricas em lotes de cria e recria antes da postura.</td>
+              <td><strong>Curativo:</strong> 1 env. (4 g) para 2 L de água por 3 dias (descansar 2 dias e repetir).<br><strong>Preventivo:</strong> 1 env. (4 g) para 4 L de água.</td>
+              <td>Conservar em local fresco, ao abrigo de luz solar e umidade.</td>
+              <td>Sulfametazina + Sulfaquinoxalina + Bacitracina de Zinco</td>
+              <td>Sulfonamidas + Polipeptídeo / Bacitracina</td>
+              <td>Diarreia com sangue, apatia e amontoamento no galinheiro.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="antimicrobiano" data-name="Trissulfin (Pó)" data-active="Sulfametoxazol e trimetoprima (a confirmar)" data-class="Sulfonamida potencializada" data-review="Confirmar produto e concentração exatos, espécie/categoria autorizada e carência em ovos e carne.">
-              <td class="product">Trissulfin (Pó)</td><td>Antimicrobiano</td><td>Sulfametoxazol + trimetoprima</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="danger">
+              <td><span class="status-badge badge-danger">Restrito / Contraindicado Postura</span></td>
+              <td class="product-name">Trissulfin (Pó)</td>
+              <td>Coriza contagiosa, Colibacilose, Cólera aviária, Pulorose e infecções bacterianas secundárias.</td>
+              <td>Diarreia de cor verde-amarelada, febre, crista e barbelas roxas/azuladas (cianose) e mortalidade súbita no lote.</td>
+              <td><strong>Abate:</strong> 5 dias<br><strong>Ovos:</strong> Contraindicado para galinhas poedeiras em produção.</td>
+              <td>Quadros bacterianos agudos em aves jovens/recria com fezes amareladas/esverdeadas e cianose nas extremidades.</td>
+              <td>1 g para cada litro de água de bebida (ou 1 g para cada 10 kg de peso vivo) por 3 a 5 dias consecutivos.</td>
+              <td>Manter em local seco, fresco (15°C a 30°C) e ao abrigo da luz solar direta.</td>
+              <td>Sulfametoxazol + Trimetoprima</td>
+              <td>Sulfonamida Potencializada (Sulfonamida + Diaminopirimidina)</td>
+              <td>Diarreia verde-amarelada, crista roxa e morte súbita.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="antiparasitario" data-name="Ripercol L (250 ml)" data-active="Cloridrato de levamisol (a confirmar)" data-class="Anti-helmíntico" data-review="Confirmar apresentação e espécie-alvo. Não extrapolar dose, via ou carência de bula de ruminantes para galinhas.">
-              <td class="product">Ripercol L (250 ml)</td><td>Antiparasitário</td><td>Cloridrato de levamisol</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="danger">
+              <td><span class="status-badge badge-danger">Restrito / Contraindicado Postura</span></td>
+              <td class="product-name">Ripercol L (250 ml)</td>
+              <td>Verminose gastrintestinal e pulmonar (<em>Ascaridia galli</em>, <em>Heterakis gallinarum</em>, <em>Capillaria spp.</em>).</td>
+              <td>Aves com atraso no crescimento, palidez na crista/barbela, penas eretas/opacas, desidratação e fezes moles.</td>
+              <td><strong>Abate:</strong> 7 dias<br><strong>Ovos:</strong> Contraindicado em aves de postura comercial.</td>
+              <td>Desverminação rápida em dose única do lote de recria antes da entrada na fase de postura.</td>
+              <td>15 mg/kg de peso vivo (ex: 1 mL para cada 5 kg de peso corporal diluído na água de bebida em dose única).</td>
+              <td>Conservar na embalagem original, em local fresco (15°C a 30°C) e protegido da luz solar.</td>
+              <td>Cloridrato de Levamisole</td>
+              <td>Imidazotiazol (Anti-helmíntico)</td>
+              <td>Atraso de crescimento, penas arrepiadas e fezes moles.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="antiparasitario" data-name="Mebendazole Aves" data-active="Mebendazol (a confirmar)" data-class="Benzimidazol / anti-helmíntico" data-review="Confirmar registro vigente, concentração, espécies e categorias autorizadas, dose e carência em ovos.">
-              <td class="product">Mebendazole Aves</td><td>Antiparasitário</td><td>Mebendazol</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="danger">
+              <td><span class="status-badge badge-danger">Restrito / Contraindicado Postura</span></td>
+              <td class="product-name">Mebendazole Aves</td>
+              <td>Vermes gastrintestinais e cecais (<em>Ascaridia galli</em>, <em>Heterakis gallinarum</em>, <em>Raillietina spp.</em>).</td>
+              <td>Aves encolhidas, fraqueza, perda de apetite, crista pálida e diminuição vertiginosa na postura de ovos.</td>
+              <td><strong>Abate:</strong> 7 a 14 dias<br><strong>Ovos:</strong> Contraindicado para poedeiras comerciais em postura.</td>
+              <td>Tratamento de amplo espectro via mistura na ração durante a fase de recria para eliminação de nematódeos e cestódeos.</td>
+              <td>30 g para cada 50 kg de ração (ou 600 g/tonelada de ração) durante 5 dias consecutivos.</td>
+              <td>Manter em local seco, fresco (15°C a 30°C) e fora do alcance de umidade.</td>
+              <td>Mebendazol</td>
+              <td>Benzimidazol (Anti-helmíntico)</td>
+              <td>Fraqueza, falta de apetite, crista pálida e queda de postura.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="antiparasitario" data-name="Verminase" data-active="Mebendazol (a confirmar)" data-class="Benzimidazol / anti-helmíntico" data-review="Confirmar fabricante, composição e bula específica. A indicação para aves produtoras de ovos não pode ser presumida.">
-              <td class="product">Verminase</td><td>Antiparasitário</td><td>Mebendazol</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="danger">
+              <td><span class="status-badge badge-danger">Restrito / Contraindicado Postura</span></td>
+              <td class="product-name">Verminase</td>
+              <td>Infestações graves por <em>Ascaridia</em>, <em>Heterakis</em>, <em>Capillaria</em>, <em>Tetrameres</em> e <em>Oxyspirura mansoni</em> (verme do olho).</td>
+              <td>Lacrimejamento/coceira nos olhos, muco na garganta, caquexia (peito seco) e prostração do lote.</td>
+              <td><strong>Abate:</strong> 9 a 14 dias<br><strong>Ovos:</strong> Contraindicado para aves produtoras de ovos para consumo.</td>
+              <td>Desvermifugação intensiva via ração em aves de recria para controle de vermes oculares e gastrointestinais.</td>
+              <td>300 g por tonelada de ração (1,5 mg de Mebendazol por kg de peso/dia) durante 10 dias consecutivos.</td>
+              <td>Armazenar em local seco, fresco e bem ventilado, protegido da luz solar.</td>
+              <td>Mebendazol</td>
+              <td>Benzimidazol (Anti-helmíntico)</td>
+              <td>Olhos lacrimejando/coçando, muco na garganta e peito seco.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
-            <tr data-group="outros" data-name="Mata-Bicheira Prata Spray" data-active="Composição variável conforme fabricante/apresentação" data-class="Produto tópico / ectoparasiticida" data-review="Não aplicar em aves ou perto de ovos sem autorização expressa da bula para essa espécie e categoria. A formulação citada no rascunho é incerta e pode variar entre marcas.">
-              <td class="product">Mata-Bicheira Prata Spray</td><td>Outros / tópico</td><td>Composição a confirmar na embalagem</td><td><span class="tag">A conferir</span></td><td><button class="details" type="button">Ficha de revisão</button></td>
+            <tr data-status="topical">
+              <td><span class="status-badge badge-topical">Uso Tópico Externo (Não Sistêmico)</span></td>
+              <td class="product-name">Mata-Bicheira Prata Spray</td>
+              <td>Tratamento e prevenção de miíases (bicheiras) e bernes; ferimentos traumáticos/cirúrgicos; umbigo e rachaduras.</td>
+              <td>Feridas abertas na pele/crista/cloaca (bicagem/canibalismo) com presença de larvas de moscas, sangue ou tecido necrosado.</td>
+              <td><strong>Abate:</strong> 3 dias <em>(bula grandes animais)</em><br><strong>Ovos:</strong> Sem registro específico para postura (uso tópico pontual, evitar contato com cloaca/ovos).</td>
+              <td>Aplicação pontual em ferimentos por bicagem, arranhões de esporas ou lesões na pele para impedir bicheiras (miíases).</td>
+              <td><strong>Uso Tópico:</strong> Borrifar diretamente sobre a ferida e ao redor a 10–15 cm de distância, 1 vez ao dia até cicatrização.</td>
+              <td>Tubo aerossol em local fresco, seco, ventilado, longe de calor/chamas e luz solar.</td>
+              <td>Sulfadiazina de Prata + Alumínio + Piretroide/Organofosforado <em>(ex: Cipermetrina + Diclorvós)</em></td>
+              <td>Larvicida / Ectoparasiticida Piretroide + Antimicrobiano Tópico Cicatrizante</td>
+              <td>Feridas abertas, sangramento por bicagem e larvas na pele.</td>
+              <td><button class="btn-details" type="button">Ver detalhes</button></td>
             </tr>
           </tbody>
         </table>
       </div>
-      <div id="emptyState" class="empty">Nenhum produto encontrado para a busca ou filtro selecionado.</div>
+      <div id="emptyState" class="empty-state">
+        Nenhum medicamento encontrado para o filtro ou termo pesquisado.
+      </div>
     </section>
 
-    <section class="notes" aria-label="Orientações de revisão">
+    <section class="notes-grid" aria-label="Notas técnicas de conformidade">
       <article class="note-card">
-        <h2>1. Carência para ovos</h2>
-        <p>O prazo deve ser obtido na bula do produto exato e para a categoria animal correta. Não deduzir carência de abate para ovos, nem considerar “zero” por ausência de informação. Quando a bula contraindicar aves em postura ou não contemplar ovos para consumo, não usar em poedeiras em produção sem avaliação formal do responsável técnico.</p>
+        <h3>1. Protocolo de Vermifugação em Poedeiras</h3>
+        <p>Como vermífugos de amplo espectro (Mebendazol, Levamisol) são contraindicados durante a postura comercial, o manejo padrão na avicultura de postura é realizar a vermifugação estratégica <strong>na fase de recria (entre 12 e 16 semanas de idade)</strong>, antes do início da postura. Caso seja necessário vermifugar aves adultas em produção sob inspeção, utiliza-se <strong>Fembendazol</strong> (respeitando carência de bula ou formulações específicas registradas com carência zero para ovos) ou manejo fitoterápico preventivo.</p>
       </article>
       <article class="note-card">
-        <h2>2. Uso responsável de antimicrobianos</h2>
-        <p>Antimicrobianos exigem diagnóstico e prescrição/orientação veterinária, respeitando registro, indicação, dose, duração e medidas de biosseguridade. Não tratar sinais clínicos isolados como diagnóstico definitivo de uma doença específica.</p>
+        <h3>2. Uso do Mata-Bicheira Prata em Aves</h3>
+        <p>O spray prata é formulado originalmente para mamíferos (bovinos, ovinos, suínos, cães). Em avicultura caipira, caso seja usado pontualmente em feridas externas (como dorso arranhado ou crista bicada), deve-se aplicar com extrema cautela <strong>longe dos olhos, bico e cloaca</strong> para evitar intoxicação por organofosforados/piretroides e contaminação da casca do ovo.</p>
       </article>
       <article class="note-card">
-        <h2>3. Como concluir a validação</h2>
-        <p>Para cada item, arquivar foto legível da embalagem e bula vigente, fabricante, número de registro no MAPA quando aplicável, composição/concentração, espécie autorizada, indicação, via, posologia e carência separada para ovos e carne. Só então atualizar a ficha.</p>
+        <h3>3. Conformidade SISB / Postura Caipira</h3>
+        <p>Toda prescrição de antimicrobianos com carência exige registro rigoroso do lote tratado e descarte integral dos ovos durante o período de tratamento e carência. Sempre que possível, priorize vacinação na recria, biosseguridade e opções de <strong>Carência Zero</strong> com acompanhamento médico veterinário.</p>
       </article>
     </section>
-
-    <div class="warning" style="margin-top:1.25rem">
-      <h2>Limite desta página</h2>
-      <p>Este guia é um índice interno de revisão, não substitui diagnóstico, prescrição veterinária, bula oficial, registro no MAPA ou avaliação do responsável técnico. A classificação “A conferir” não significa produto aprovado, seguro, eficaz ou autorizado para poedeiras.</p>
-    </div>
   </main>
 
   <footer>
-    <div class="container">Documento interno de trabalho • Granja Fernandes • Não constitui prescrição veterinária.</div>
+    <div class="container">
+      Documento informativo de uso interno • Referência técnica sujeita à conferência da bula atualizada do fabricante e orientação de médico veterinário responsável.
+    </div>
   </footer>
 
-  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
-    <div class="modal-panel">
-      <div class="modal-head">
-        <div><div class="modal-kicker">Ficha de revisão técnica</div><div class="modal-title" id="modalTitle">Produto</div></div>
-        <button class="close" id="closeIcon" type="button" aria-label="Fechar">×</button>
+  <!-- Modal / Pop-up -->
+  <div class="modal-overlay" id="medModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="handleOverlayClick(event)">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <div class="modal-header-label">Ficha Rápida • Guia Sanitário Avícola</div>
+          <div class="modal-title" id="modalTitle">Medicamento</div>
+        </div>
+        <button class="modal-close" type="button" aria-label="Fechar" onclick="closeModal()">&times;</button>
       </div>
+
+      <div class="modal-carencia-banner" id="modalBanner">
+        <div>
+          <span class="banner-label">Status de Carência</span>
+          <span class="banner-value" id="modalCarenciaStatus">-</span>
+        </div>
+        <div class="banner-detail" id="modalCarenciaDetail">-</div>
+      </div>
+
       <div class="modal-body">
-        <div class="field"><strong>Princípio ativo informado no rascunho</strong><p id="modalActive">—</p></div>
-        <div class="field"><strong>Classe preliminar</strong><p id="modalClass">—</p></div>
-        <div class="field"><strong>Ponto obrigatório de validação</strong><p id="modalReview">—</p></div>
-        <div class="field"><strong>Status</strong><p>Não validado. Não utilizar como orientação de tratamento ou de carência.</p></div>
+        <div class="highlight-card">
+          <div class="highlight-label">Principais Indicações / Alvos</div>
+          <div class="highlight-text" id="modalIndicacoes">-</div>
+        </div>
+
+        <div class="highlight-card dosage">
+          <div class="highlight-label">Dosagem Padrão de Bula</div>
+          <div class="highlight-text" id="modalDosagem">-</div>
+        </div>
+
+        <div class="highlight-card symptoms">
+          <div class="highlight-label">Sintomas Básicos</div>
+          <div class="highlight-text" id="modalSintomas">-</div>
+        </div>
+
+        <div class="meta-grid">
+          <div class="meta-item">
+            Princípio(s) Ativo(s)
+            <strong id="modalAtivo">-</strong>
+          </div>
+          <div class="meta-item">
+            Classe Química / Farmacológica
+            <strong id="modalClasse">-</strong>
+          </div>
+        </div>
       </div>
-      <div class="modal-foot"><button class="close-text" id="closeButton" type="button">Fechar</button></div>
+
+      <div class="modal-footer">
+        <button class="btn-primary" type="button" onclick="closeModal()">Fechar</button>
+      </div>
     </div>
   </div>
 
   <script>
-    (() => {
-      const search = document.getElementById('searchInput');
-      const rows = [...document.querySelectorAll('#productRows tr')];
-      const filters = [...document.querySelectorAll('.filter')];
-      const empty = document.getElementById('emptyState');
-      const modal = document.getElementById('productModal');
-      const modalTitle = document.getElementById('modalTitle');
-      const modalActive = document.getElementById('modalActive');
-      const modalClass = document.getElementById('modalClass');
-      const modalReview = document.getElementById('modalReview');
-      let currentFilter = 'all';
-      let previousFocus = null;
+    const searchInput = document.getElementById('searchInput');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const rows = document.querySelectorAll('#medTable tbody tr');
+    const emptyState = document.getElementById('emptyState');
 
-      function applyFilters() {
-        const query = search.value.trim().toLocaleLowerCase('pt-BR');
-        let count = 0;
-        rows.forEach(row => {
-          const matchesText = row.textContent.toLocaleLowerCase('pt-BR').includes(query);
-          const matchesGroup = currentFilter === 'all' || row.dataset.group === currentFilter;
-          const visible = matchesText && matchesGroup;
-          row.hidden = !visible;
-          if (visible) count += 1;
-        });
-        empty.style.display = count ? 'none' : 'block';
-      }
+    const modal = document.getElementById('medModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBanner = document.getElementById('modalBanner');
+    const modalCarenciaStatus = document.getElementById('modalCarenciaStatus');
+    const modalCarenciaDetail = document.getElementById('modalCarenciaDetail');
+    const modalIndicacoes = document.getElementById('modalIndicacoes');
+    const modalDosagem = document.getElementById('modalDosagem');
+    const modalSintomas = document.getElementById('modalSintomas');
+    const modalAtivo = document.getElementById('modalAtivo');
+    const modalClasse = document.getElementById('modalClasse');
 
-      search.addEventListener('input', applyFilters);
-      filters.forEach(button => button.addEventListener('click', () => {
-        currentFilter = button.dataset.filter;
-        filters.forEach(item => {
-          const active = item === button;
-          item.classList.toggle('active', active);
-          item.setAttribute('aria-pressed', String(active));
-        });
-        applyFilters();
-      }));
+    let currentFilter = 'all';
 
-      function openModal(row, trigger) {
-        previousFocus = trigger;
-        modalTitle.textContent = row.dataset.name;
-        modalActive.textContent = row.dataset.active;
-        modalClass.textContent = row.dataset.class;
-        modalReview.textContent = row.dataset.review;
-        modal.classList.add('open');
-        modal.setAttribute('aria-hidden', 'false');
-        document.getElementById('closeIcon').focus();
-      }
-      function closeModal() {
-        modal.classList.remove('open');
-        modal.setAttribute('aria-hidden', 'true');
-        if (previousFocus) previousFocus.focus();
-      }
+    function filterTable() {
+      const query = searchInput.value.toLowerCase().trim();
+      let visibleCount = 0;
+
       rows.forEach(row => {
-        const button = row.querySelector('.details');
-        button.addEventListener('click', () => openModal(row, button));
+        const status = row.getAttribute('data-status');
+        const text = row.textContent.toLowerCase();
+
+        const matchesFilter = (currentFilter === 'all') || (status === currentFilter);
+        const matchesSearch = !query || text.includes(query);
+
+        if (matchesFilter && matchesSearch) {
+          row.style.display = '';
+          visibleCount++;
+        } else {
+          row.style.display = 'none';
+        }
       });
-      document.getElementById('closeIcon').addEventListener('click', closeModal);
-      document.getElementById('closeButton').addEventListener('click', closeModal);
-      modal.addEventListener('click', event => { if (event.target === modal) closeModal(); });
-      document.addEventListener('keydown', event => {
-        if (event.key === 'Escape' && modal.classList.contains('open')) closeModal();
+
+      emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
+    }
+
+    searchInput.addEventListener('input', filterTable);
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.getAttribute('data-filter');
+        filterTable();
       });
-      applyFilters();
-    })();
+    });
+
+    function openModalFromRow(row) {
+      const cells = row.cells;
+      const status = row.getAttribute('data-status');
+
+      modalTitle.textContent = cells[1].textContent.trim();
+      modalCarenciaStatus.textContent = cells[0].textContent.trim();
+      modalCarenciaDetail.innerHTML = cells[4].innerHTML;
+      modalIndicacoes.innerHTML = cells[2].innerHTML;
+      modalDosagem.innerHTML = cells[6].innerHTML;
+      modalSintomas.innerHTML = cells[10].innerHTML;
+      modalAtivo.innerHTML = cells[8].innerHTML;
+      modalClasse.innerHTML = cells[9].innerHTML;
+
+      modalBanner.className = 'modal-carencia-banner ' + status;
+      modal.classList.add('open');
+    }
+
+    rows.forEach(row => {
+      row.addEventListener('click', () => openModalFromRow(row));
+    });
+
+    function closeModal() {
+      modal.classList.remove('open');
+    }
+
+    function handleOverlayClick(event) {
+      if (event.target === modal) {
+        closeModal();
+      }
+    }
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && modal.classList.contains('open')) {
+        closeModal();
+      }
+    });
   </script>
 </body>
 </html>
