@@ -1,5 +1,17 @@
 # Changelog — Granja Fernandes / GitHub Pages
 
+## 2026-12-31 — Restauração literal do HTML do Guia Sanitário Avícola
+
+- O arquivo `guia-sanitario-aviario.html` foi restaurado para corresponder ao HTML integral enviado pelo usuário na conversa.
+- A restauração preserva o conteúdo, a estrutura, os estilos CSS, a tabela, os textos, os filtros, os pop-ups e o JavaScript exatamente como fornecidos, sem revisão editorial ou alteração funcional.
+- Os metadados foram mantidos exatamente como no HTML enviado: `noindex, nofollow`.
+- A página continua independente e fora dos menus, da Home e dos links de navegação pública.
+- O conteúdo técnico (indicações, princípios ativos, doses e períodos de carência) foi preservado como material fornecido pelo usuário e não foi validado nesta operação.
+
+### Rastreabilidade
+- `GF-CODE-072` — restauração literal de `guia-sanitario-aviario.html`.
+
+
 ## 2026-09-20 — Correção visual dos produtos e rodapé
 
 ### Correção dos cartões de produtos
