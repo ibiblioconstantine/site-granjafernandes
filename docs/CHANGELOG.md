@@ -191,3 +191,21 @@ A documentação integral das decisões permanece no repositório privado de con
 - Atualizado o número de destino centralizado em `assets/js/main.js`, garantindo que os CTAs `data-whatsapp` abram a conversa com o número principal.
 - Mantidos os textos de mensagem dos botões e os demais elementos visuais.
 - Commit de código: `GF-CODE-048`.
+
+
+## 2026-12-31 — Publicação com domínio personalizado
+
+- Configurado no Registro.br, em modo avançado, o apontamento DNS para o GitHub Pages.
+- Criados quatro registros do tipo A para o domínio raiz `granjafernandes.com.br`, apontando para os endereços IPv4 oficiais do GitHub Pages: `185.199.108.153`, `185.199.109.153`, `185.199.110.153` e `185.199.111.153`.
+- Criado o registro CNAME de `www.granjafernandes.com.br` para `ibiblioconstantine.github.io`.
+- Cadastrado no GitHub Pages o domínio personalizado `www.granjafernandes.com.br`; arquivo `CNAME` confirmado no repositório com esse conteúdo.
+- Validado pelo GitHub o DNS (mensagem **DNS check successful**).
+- Habilitada a opção **Enforce HTTPS** no GitHub Pages.
+- Usuário confirmou que os dois endereços, com e sem `www`, abrem o site.
+- Nenhuma alteração de conteúdo ou layout das páginas foi realizada nesta etapa; o trabalho concentrou-se na publicação pelo domínio próprio.
+
+### Resultado
+O site está acessível pelo domínio personalizado com HTTPS: `https://www.granjafernandes.com.br/` e `https://granjafernandes.com.br/`.
+
+### Rastreabilidade
+- `GF-DOC-069` — documentação da configuração DNS, validação GitHub Pages e ativação HTTPS.
